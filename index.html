@@ -78,27 +78,46 @@
       <section class="reservation" id="reservation">
         <div class="reservation__form">
           <h2 class="reservation__title">Reservar uma mesa</h2>
-            <form action="/process-form" class="form reservation__form">
+            <form action="process-form" class="form reservation__form">
                   <label class="form__label" for="Nome">Nome*</label>
-                    <input type="text"
+                    <input
+                     type="text"
+                      id="Nome"
+                      name="nome"
                       class="form__input"
-                      placeholder="Nome">
+                      placeholder="Nome"
+                      required>
                     <label class="form__label" for="Numero">Numero de convidados*</label>
                     <input type="number"
+                      id="Numero"
+                      name="convidados"
                       class="form__input"
-                      placeholder="1-8">
+                      placeholder="1-8"
+                      required>
                     <label class="form__label" for="DataeNascimento">Data e Hora*</label>
                     <input type="datetime-local"
+                      id="DataeNascimento"
+                      name="data_hora"
                       class="form__input"
+                      required
                       >
-                  <label class="form__label" for="email">seu e-mail*</label>
+                  <label class="form__label" for="e-mail">seu e-mail*</label>
                     <input type="email"
+                      id="e-mail"
+                      name="email"
                       class="form__input"
                       placeholder="email@email.com"
+                      required
                       >
-                  <button type="button" class="form__button">Reservar uma mesa</button>
+                  <button type="submit" for="termos" class="form__button">Reservar uma mesa</button>
                   <div class="form__checkbox">
-                    <input type="checkbox" id="termos" class="form__check-input">Eu concordo com os termos de uso
+                    <input
+                    type="checkbox"
+                    id="termos"
+                    name="termos"
+                    class="form__check-input"
+                    required>
+                    <label for="termos" class="form__label">Eu concordo com os termos de uso</label>
                   </div>
                 </form>
         </div>
