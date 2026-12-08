@@ -1,10 +1,10 @@
 .recipes {
   background-color: #0a2750;
-  background-image: url('./images/background_recipes.svg');
+  background-image: url('../images/background_recipes.svg');
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
-  padding: 80px 80px 100px;
+  padding: 100px 80px 215px;
   box-sizing: border-box;
 }
 
